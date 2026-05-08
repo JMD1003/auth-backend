@@ -1,0 +1,5 @@
+.env
+backend/view
+backend/__pycache__/
+backend/*.pyc
+backend/staticfiles/
